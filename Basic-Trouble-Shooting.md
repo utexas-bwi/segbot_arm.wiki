@@ -2,7 +2,7 @@ Some reasons the arm occasionally fails to launch do to it hanging on the xtion.
 If these fail try launch the arm directly running 
 <code> roslaunch jaco_driver mico_arm.launch </code> 
 If this fails try going into the kinova package you downloaded from above and run the ExampleRestoreFactoryDefault the relative path to the file to compile it should be <br>
-~/kinova/Documentation/API Examples/Ubuntu/64Bits/Examples/ExampleRestoreFactoryDefault/Debug 
+<code>~/kinova/Documentation/API Examples/Ubuntu/64Bits/Examples/ExampleRestoreFactoryDefault/Debug </code>
 Compile the executable if it has not been done already and run it and the try to rerun the arm 
 Overall the arm is very finicky so try these things a few times.
 
