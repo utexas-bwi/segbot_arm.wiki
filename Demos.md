@@ -1,2 +1,2 @@
 For the grasping demo after launching the arm and moving the robot near a table with objects: <br>
-<code>roslaunch mimic_motion agile_grasp_demo.launch</code> and <code>rosrun mimic_motion agile_grasp_demp</code>
+<code>roslaunch mimic_motion agile_grasp_demo.launch</code> and <code>rosrun mimic_motion agile_grasp_demo</code>
