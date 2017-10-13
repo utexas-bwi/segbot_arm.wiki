@@ -4,11 +4,15 @@
 4. Turn on the base pushing the green button first and then the yellow button
 5. Open a new terminal and run:  
    
-    roslaunch segbot_arm_launch segbot_v2.arm.launch use_xtion:=true
+````
+roslaunch segbot_arm_launch segbot_v2.arm.launch use_xtion:=true
+````
 
 6. Check in a separate terminal if the xtion topics are running: 
 
-    rostopic list | grep "xtion"
+````
+rostopic list | grep "xtion"
+````
 
-8. Look in rviz to insure that no errors have occurred and localize the robot
-9. Check if the arm is back drive able by pushing it. If it is stiff, then it has not been properly initialized.
+7. Look in rviz to insure that no errors have occurred and localize the robot
+8. Check if the arm is back drive able by pushing it. If it is stiff, then it has not been properly initialized.
